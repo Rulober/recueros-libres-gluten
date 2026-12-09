@@ -1,0 +1,11 @@
+# Configuración local con credenciales
+config/config.php
+
+# Imágenes subidas desde el panel de administración
+img/productos/producto_*
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

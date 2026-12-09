@@ -1,0 +1,5 @@
+# Las imágenes subidas nunca se ejecutan como código
+<FilesMatch "\.(php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
+php_flag engine off

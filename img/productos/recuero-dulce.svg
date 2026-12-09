@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <radialGradient id="crust-dorado" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#f2c27a"/>
+      <stop offset="0.55" stop-color="#d98f3b"/>
+      <stop offset="1" stop-color="#9c5a1e"/>
+    </radialGradient>
+    <radialGradient id="crust-tostado" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#e0a45e"/>
+      <stop offset="0.55" stop-color="#b8702c"/>
+      <stop offset="1" stop-color="#6e3a12"/>
+    </radialGradient>
+    <radialGradient id="crust-oscuro" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#a66a3c"/>
+      <stop offset="0.55" stop-color="#6b3d1f"/>
+      <stop offset="1" stop-color="#2e170a"/>
+    </radialGradient>
+    <radialGradient id="crust-palido" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#fbeedb"/>
+      <stop offset="0.55" stop-color="#f0d6ae"/>
+      <stop offset="1" stop-color="#cfa877"/>
+    </radialGradient>
+    <radialGradient id="crust-integral" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#b98552"/>
+      <stop offset="0.55" stop-color="#8a5a30"/>
+      <stop offset="1" stop-color="#4f2f15"/>
+    </radialGradient>
+    <radialGradient id="crust-brillo" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#ffcf7e"/>
+      <stop offset="0.55" stop-color="#e8902e"/>
+      <stop offset="1" stop-color="#a85414"/>
+    </radialGradient>
+    <filter id="sombra" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="grano" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 0.5"/>
+    </filter>
+    <filter id="textura-corteza" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="3" seed="3" result="t"/>
+      <feDisplacementMap in="SourceGraphic" in2="t" scale="6"/>
+    </filter>
+    <pattern id="arpillera" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#cdb38a"/>
+      <path d="M0 2.5h10M0 7.5h10" stroke="#b39466" stroke-width="2.2"/>
+      <path d="M2.5 0v10M7.5 0v10" stroke="#d9c39d" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="lino" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#ece5da"/>
+      <path d="M0 1.5h6M0 4.5h6" stroke="#e2d9cb" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="miga" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#fbf1dc"/>
+      <stop offset="0.8" stop-color="#efdcb8"/>
+      <stop offset="1" stop-color="#d9b98a"/>
+    </radialGradient>
+    <radialGradient id="miga-integral" cx="50%" cy="50%" r="60%">
+      <stop offset="0" stop-color="#d9b88f"/>
+      <stop offset="1" stop-color="#b48a5c"/>
+    </radialGradient>
+    <radialGradient id="pizarra" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#4a4644"/><stop offset="1" stop-color="#1f1d1c"/></radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#pizarra)"/><ellipse cx="470" cy="560" rx="260" ry="70" fill="#000" opacity="0.6" filter="url(#sombra)"/><g transform="rotate(-25 450 470)"><ellipse cx="450" cy="470" rx="260" ry="115" fill="url(#crust-brillo)" filter="url(#textura-corteza)"/><ellipse cx="411.0" cy="429.75" rx="156.0" ry="40.25" fill="#fff" opacity="0.13"/><path d="M281.6 422.6 Q309.8 470.0 325.9 517.4" stroke="#ffcf7e" stroke-width="18.4" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M375.0 413.7 Q407.2 470.0 427.5 526.3" stroke="#ffcf7e" stroke-width="18.4" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M472.5 413.7 Q504.8 470.0 525.0 526.3" stroke="#ffcf7e" stroke-width="18.4" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M574.1 422.6 Q602.2 470.0 618.4 517.4" stroke="#ffcf7e" stroke-width="18.4" stroke-linecap="round" fill="none" opacity="0.95"/></g><ellipse cx="740" cy="430" rx="330" ry="80" fill="#000" opacity="0.6" filter="url(#sombra)"/><g transform="rotate(-12 720 330)"><ellipse cx="720" cy="330" rx="330" ry="135" fill="url(#crust-brillo)" filter="url(#textura-corteza)"/><ellipse cx="670.5" cy="282.75" rx="198.0" ry="47.25" fill="#fff" opacity="0.13"/><path d="M493.9 275.5 Q519.8 330.0 533.6 384.5" stroke="#ffcf7e" stroke-width="21.6" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M572.7 265.3 Q602.2 330.0 619.8 394.7" stroke="#ffcf7e" stroke-width="21.6" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M653.6 260.8 Q684.8 330.0 703.9 399.2" stroke="#ffcf7e" stroke-width="21.6" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M736.1 260.8 Q767.2 330.0 786.4 399.2" stroke="#ffcf7e" stroke-width="21.6" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M820.2 265.3 Q849.8 330.0 867.3 394.7" stroke="#ffcf7e" stroke-width="21.6" stroke-linecap="round" fill="none" opacity="0.95"/><path d="M906.4 275.5 Q932.2 330.0 946.1 384.5" stroke="#ffcf7e" stroke-width="21.6" stroke-linecap="round" fill="none" opacity="0.95"/></g><rect width="1200" height="800" fill="#fff" filter="url(#grano)" opacity="0.35"/>
+</svg>

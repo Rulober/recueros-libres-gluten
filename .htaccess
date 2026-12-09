@@ -1,0 +1,16 @@
+# Sin listado de directorios
+Options -Indexes
+
+# Bloquea el acceso directo a configuración, base de datos y archivos internos
+RedirectMatch 404 ^/.*/(config|database|includes)/
+RedirectMatch 404 /\.git
+<FilesMatch "\.(sql|md|py)$">
+    Require all denied
+</FilesMatch>
+
+# Cabeceras de seguridad básicas
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
